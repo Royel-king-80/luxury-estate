@@ -1,0 +1,104 @@
+[
+  {
+    "id": 1,
+    "estate_title": "Luxury Family Villa",
+    "segment_name": "Residential",
+    "image": "https://images.unsplash.com/photo-1613977257363-707ba9348227",
+    "description": "Modern luxury villa with swimming pool and beautiful garden.",
+    "price": "$450,000",
+    "status": "sale",
+    "location": "Gulshan, Dhaka",
+    "area": "4500 sqft",
+    "facilities": [
+      "Swimming Pool",
+      "Gym",
+      "Parking",
+      "24/7 Security"
+    ]
+  },
+  {
+    "id": 2,
+    "estate_title": "Modern Apartment",
+    "segment_name": "Residential",
+    "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85",
+    "description": "Stylish apartment located in the heart of the city.",
+    "price": "$1,200/month",
+    "status": "rent",
+    "location": "Dhanmondi, Dhaka",
+    "area": "1800 sqft",
+    "facilities": [
+      "Elevator",
+      "Gym",
+      "Parking",
+      "Security"
+    ]
+  },
+  {
+    "id": 3,
+    "estate_title": "Beachfront House",
+    "segment_name": "Residential",
+    "image": "https://images.unsplash.com/photo-1564013799919-ab600027ffc6",
+    "description": "Beautiful beachfront property with breathtaking sea views.",
+    "price": "$650,000",
+    "status": "sale",
+    "location": "Cox's Bazar",
+    "area": "5200 sqft",
+    "facilities": [
+      "Sea View",
+      "Private Garden",
+      "Swimming Pool",
+      "Security"
+    ]
+  },
+  {
+    "id": 4,
+    "estate_title": "Luxury Penthouse",
+    "segment_name": "Residential",
+    "image": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c",
+    "description": "Premium penthouse with rooftop access and modern facilities.",
+    "price": "$2,500/month",
+    "status": "rent",
+    "location": "Banani, Dhaka",
+    "area": "3000 sqft",
+    "facilities": [
+      "Rooftop Access",
+      "Gym",
+      "Lift",
+      "24/7 Security"
+    ]
+  },
+  {
+    "id": 5,
+    "estate_title": "Country Side Villa",
+    "segment_name": "Residential",
+    "image": "https://images.unsplash.com/photo-1570129477492-45c003edd2be",
+    "description": "Peaceful villa surrounded by greenery and natural beauty.",
+    "price": "$520,000",
+    "status": "sale",
+    "location": "Sylhet",
+    "area": "4800 sqft",
+    "facilities": [
+      "Large Garden",
+      "Garage",
+      "Security",
+      "Children's Playground"
+    ]
+  },
+  {
+    "id": 6,
+    "estate_title": "Smart Home Residence",
+    "segment_name": "Residential",
+    "image": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750",
+    "description": "Fully automated smart home with advanced technology features.",
+    "price": "$720,000",
+    "status": "sale",
+    "location": "Uttara, Dhaka",
+    "area": "4000 sqft",
+    "facilities": [
+      "Smart Home Control",
+      "Gym",
+      "Parking",
+      "24/7 Security"
+    ]
+  }
+]
